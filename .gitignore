@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/coverage
+frontend/*.local
+frontend/.env
+frontend/.eslintcache
+frontend/*.tsbuildinfo
+frontend/test-results/
+frontend/playwright-report/
+frontend/__screenshots__/
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+frontend/*.timestamp-*-*.mjs
+
+# Backend (Symfony)
+backend/.env
+backend/.env.local
+backend/.env.local.php
+backend/.env.*.local
+backend/config/secrets/prod/prod.decrypt.private.php
+backend/public/bundles/
+backend/var/
+backend/vendor/
+backend/phpunit.xml
+backend/.phpunit.cache/
